@@ -91,7 +91,7 @@
         }
 
         .shape-preview svg {
-            width: 80px;
+            width: 140px;
             height: 80px;
             opacity: 0.85;
         }
@@ -194,12 +194,12 @@
         <p class="subtitle">คำนวณพื้นที่สี่เหลี่ยมขนมเปียกปูน</p>
 
         <div class="shape-preview">
-            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                <polygon points="50,5 95,50 50,95 5,50" fill="none" stroke="#6c63ff" stroke-width="2.5" stroke-linejoin="round"/>
-                <line x1="5" y1="50" x2="95" y2="50" stroke="#6c63ff" stroke-width="1.2" stroke-dasharray="4,3" opacity="0.5"/>
-                <line x1="50" y1="5" x2="50" y2="95" stroke="#4ade80" stroke-width="1.2" stroke-dasharray="4,3" opacity="0.5"/>
-                <circle cx="50" cy="50" r="3" fill="#6c63ff"/>
-                <text x="50" y="56" text-anchor="middle" font-size="8" fill="#6c63ff" font-family="monospace" opacity="0.7">d₁ × d₂</text>
+            <svg viewBox="0 0 160 100" xmlns="http://www.w3.org/2000/svg">
+                <polygon points="80,8 152,50 80,92 8,50" fill="none" stroke="#6c63ff" stroke-width="2.5" stroke-linejoin="round"/>
+                <line x1="8" y1="50" x2="152" y2="50" stroke="#6c63ff" stroke-width="1.2" stroke-dasharray="4,3" opacity="0.5"/>
+                <line x1="80" y1="8" x2="80" y2="92" stroke="#4ade80" stroke-width="1.2" stroke-dasharray="4,3" opacity="0.5"/>
+                <circle cx="80" cy="50" r="3" fill="#6c63ff"/>
+                <text x="80" y="56" text-anchor="middle" font-size="8" fill="#6c63ff" font-family="monospace" opacity="0.7">d₁ × d₂</text>
             </svg>
         </div>
 
@@ -207,13 +207,13 @@
 
             <div class="field-group">
                 <div class="field">
-                    <label for="p_cost">เส้นทแยง 1</label>
-                    <input type="number" name="p_cost" placeholder="0">
+                    <label for="diagonal1">เส้นทแยง 1</label>
+                    <input type="number" name="diagonal1" placeholder="0">
                 </div>
 
                 <div class="field">
-                    <label for="p_price">เส้นทแยง 2</label>
-                    <input type="number" name="p_price" placeholder="0">
+                    <label for="diagonal2">เส้นทแยง 2</label>
+                    <input type="number" name="diagonal2" placeholder="0">
                 </div>
             </div>
 

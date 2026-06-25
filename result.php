@@ -188,23 +188,23 @@
 
         <?php
 
-            $p_cost = $_POST["p_cost"];
-            $p_price = $_POST["p_price"];
+            $diagonal1 = $_POST["diagonal1"];
+            $diagonal2 = $_POST["diagonal2"];
  
 
             echo "
             <div class='result-table'>
                 <div class='result-row'>
                     <span class='result-label'>เส้นทแยง 1</span>
-                    <span class='result-value'>" . $p_cost . "<span class='unit'>หน่วย</span></span>
+                    <span class='result-value'>" . $diagonal1 . "<span class='unit'>หน่วย</span></span>
                 </div>
                 <div class='result-row'>
                     <span class='result-label'>เส้นทแยง 2</span>
-                    <span class='result-value'>" . $p_price . "<span class='unit'>หน่วย</span></span>
+                    <span class='result-value'>" . $diagonal2 . "<span class='unit'>หน่วย</span></span>
                 </div>
             </div>";
  
-            $total = $p_price * $p_cost * 0.5;
+            $total = $diagonal1 * $diagonal2 * 0.5;
             echo "
             <div class='result-total'>
                 <span class='result-label'>พื้นที่สี่เหลี่ยมขนมเปียกปูน</span>
